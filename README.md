@@ -20,7 +20,7 @@
   </li>
 </ul>
 <h2>Screenshot</h2>
-<img src="" alt="running game here">
+<img src="https://github.com/aadityaxd14/Rock_Paper_Scissors/blob/main/Screenshot%202025-09-24%20222631.png" alt="running game here">
 <ul>
   <li>Language: C</li>
 </ul>
